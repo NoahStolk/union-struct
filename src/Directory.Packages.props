@@ -18,7 +18,7 @@
 		Test-only. The snapshot tests build their own compilations, which must parse C# 14 partial constructors and
 		C# 15 unions, so this has to be at least the Roslyn that ships with SDK 11.0.100.
 		-->
-		<PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0"/>
+		<PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.13.0"/>
 	</ItemGroup>
 
 	<ItemGroup Label="Test dependencies">
